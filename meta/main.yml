@@ -3,9 +3,8 @@ galaxy_info:
   author: Andrew Rothstein
   description: installs burrow
   company: BlackRock Financial Management
-  license:
-    - MIT
-  min_ansible_version: 2.0
+  license: MIT
+  min_ansible_version: '2.0'
   platforms:
     - name: Alpine
       versions:
@@ -36,6 +35,3 @@ galaxy_info:
     - development
   role_name: burrow
   namespace: andrewrothstein
-dependencies:
-  - role: andrewrothstein.unarchive-deps
-    version: v1.2.1
